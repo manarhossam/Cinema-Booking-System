@@ -4,7 +4,8 @@ using System.Text;
 
 namespace Cinema_Seat_Booking.Enums
 {
-    internal class Booking_Status
+     enum Booking_Status
     {
+        Pending, Confirmed, Cancelled,Expired
     }
 }

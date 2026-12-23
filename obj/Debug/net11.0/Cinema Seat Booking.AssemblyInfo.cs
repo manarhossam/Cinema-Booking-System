@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Cinema Seat Booking")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+631c69c0d1d726e86e9d20fbaf66a055399ca3fa")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+06852724573b0a10bef19d65527589361607639e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Cinema Seat Booking")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Cinema Seat Booking")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

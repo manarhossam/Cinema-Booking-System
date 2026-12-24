@@ -28,7 +28,9 @@ namespace Cinema_Seat_Booking.Modules
         }
         public bool IsValid()
         {
-            return true;
+            return id > 0 &&
+          !string.IsNullOrWhiteSpace(name) &&
+          phonenumber > 0;
         }
     }
 }

@@ -4,7 +4,10 @@ using System.Text;
 
 namespace Cinema_Seat_Booking.Modules
 {
-    internal class PricingStrategy
+    internal  abstract class PricingStrategy
     {
+       
+            public abstract decimal CalculatePrice();
+        
     }
 }

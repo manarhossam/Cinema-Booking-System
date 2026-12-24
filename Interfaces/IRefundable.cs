@@ -6,5 +6,6 @@ namespace Cinema_Seat_Booking.Interfaces
 {
     internal interface IRefundable
     {
+        void Refund();
     }
 }

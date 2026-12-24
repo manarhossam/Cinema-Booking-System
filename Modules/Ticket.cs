@@ -13,16 +13,25 @@ namespace Cinema_Seat_Booking.Modules
 
         public Ticket(int id, Booking booking, string seat, decimal price)
         {
-            ticketid = id;
-            this.booking = booking;
-            seatnumber = seat;
+            // Validation
+            if (id <= 0)
+                throw new ArgumentException("Invalid Ticket ID.");
+
+            if (booking == null)
+                throw new ArgumentNullException(nameof(booking));
+
+            if (string.IsNullOrWhiteSpace(seat))
+                throw new ArgumentException("Invalid Seat Number.");
 
             if (price < 0)
                 throw new ArgumentException("Price cannot be negative.");
 
+           
+            ticketid = id;
+            this.booking = booking;
+            seatnumber = seat;
             this.price = price;
         }
-
         public decimal CalculatePrice()
         {
             return price;

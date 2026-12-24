@@ -1,10 +1,11 @@
-﻿using System;
+﻿using Cinema_Seat_Booking.Interfaces;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
 namespace Cinema_Seat_Booking.Modules
 {
-    internal class Customer
+    internal class Customer: IValidatable
     {
         public int id { get; set; }
         public string name { get; set; }
@@ -24,6 +25,10 @@ namespace Cinema_Seat_Booking.Modules
         public override string ToString()
         {
             return $"CustomerId{id}  Name{name}  phonenumber{phonenumber}";
+        }
+        public bool IsValid()
+        {
+            return true;
         }
     }
 }
